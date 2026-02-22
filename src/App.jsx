@@ -1,14 +1,18 @@
 
 import Hero from "./sections/Hero"
-import Chat from "./sections/Chat"
+import Features from "./sections/Features"
 import Demo from "./sections/Demo"
+import Chat from "./sections/Chat"
+import CTA from "./sections/CTA"
 
-export default function App(){
+export default function App() {
   return (
     <>
-      <Hero/>
-      <Demo/>
-      <Chat/>
+      <Hero />
+      <Features />
+      <Demo />
+      <Chat />
+      <CTA />
     </>
   )
 }
